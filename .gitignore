@@ -1,0 +1,3 @@
+# figure generate dagli esperimenti
+fig/*
+!fig/.gitkeep
